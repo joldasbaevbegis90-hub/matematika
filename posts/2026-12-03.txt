@@ -1,0 +1,13 @@
+<b>✅ Keshegi sorawdıń sheshimi</b>
+
+x² + 3x + √(x² + 3x − 1) = 7
+
+1) t = √(x² + 3x − 1) dep alamız, t ≥ 0.
+2) Sonda x² + 3x = t² + 1, teńleme: t² + t + 1 = 7, yaǵnıy t² + t − 6 = 0.
+3) t = 2 yamasa t = −3. t ≥ 0 bolǵanı ushın t = 2.
+4) x² + 3x − 1 = 4, yaǵnıy x² + 3x − 5 = 0. D = 9 + 20 = 29 > 0, eki túbir bar.
+5) Viet teoreması boyınsha kóbeyme = −5.
+
+Juwabı: <b>B) −5</b>
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

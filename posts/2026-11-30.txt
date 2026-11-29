@@ -1,0 +1,15 @@
+<b>🔢 Matematikalıq fakt</b>
+
+Birinshi n dana taq sannıń qosındısı hámme waqıt n² ge teń:
+
+1 = 1²
+1 + 3 = 4 = 2²
+1 + 3 + 5 = 9 = 3²
+1 + 3 + 5 + 7 = 16 = 4²
+
+Nege solay? Taq sanlardı juplap qossaq, hár jup birdey nátiyje beredi.
+
+🧠 Sınap kór: 1 + 3 + 5 + … + 39 = ?
+Juwabı: <tg-spoiler>400 (20 dana taq san, 20² = 400)</tg-spoiler>
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

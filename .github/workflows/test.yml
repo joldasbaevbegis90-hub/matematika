@@ -1,0 +1,17 @@
+name: Telegram sinov
+
+on:
+  workflow_dispatch:
+
+jobs:
+  sinov:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kanalga sinov xabar yuborish
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHANNEL }}
+        run: |
+          curl --fail-with-body -sS -X POST "https://api.telegram.org/bot${TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${CHAT}" \
+            --data-urlencode "text=Sinaq xabar: kanal boti isleydi ✅"

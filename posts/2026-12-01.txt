@@ -1,0 +1,14 @@
+<b>⚡ Lifehack: 5 penen tamamlanatuǵın sandı kvadratqa kóteriw</b>
+
+Qaǵıyda: (a5)² degende a·(a + 1) sanın jazamız, keyin 25 qosıp jazamız.
+
+Mısal:
+35²: 3·4 = 12, keyin 25 → 1225
+75²: 7·8 = 56, keyin 25 → 5625
+
+Nege isleydi? (10a + 5)² = 100a² + 100a + 25 = 100·a(a + 1) + 25
+
+🧠 Sınap kór: 85² = ?
+Juwabı: <tg-spoiler>7225 (8·9 = 72, keyin 25)</tg-spoiler>
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

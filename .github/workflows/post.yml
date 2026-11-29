@@ -1,0 +1,22 @@
+name: Kanalga post yuborish
+
+on:
+  schedule:
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+    inputs:
+      sana:
+        description: 'Qaysi sana posti (YYYY-MM-DD). Bosh qoldirsangiz bugungi.'
+        required: false
+
+jobs:
+  yuborish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post yuborish
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+          POST_DATE: ${{ github.event.inputs.sana }}
+        run: python3 send_post.py

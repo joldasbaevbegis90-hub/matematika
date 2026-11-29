@@ -1,0 +1,16 @@
+<b>📝 Milliy sertifikat stilindegi soraw</b>
+
+x² + 3x + √(x² + 3x − 1) = 7 teńlemesiniń barlıq haqıyqıy túbirleriniń kóbeymesin tabıń.
+
+A) 5
+B) −5
+C) −10
+D) −15
+
+💡 Ideya: t = √(x² + 3x − 1) dep alıń, t ≥ 0 ekenin umıtpań!
+
+💬 Juwabıńdı komentariyada jaz! Sheshimi ertaǵa kanalda boladı.
+
+Juwap: <tg-spoiler>B</tg-spoiler>
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

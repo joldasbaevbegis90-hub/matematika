@@ -1,0 +1,16 @@
+<b>✅ Mock testtiń juwapları</b>
+
+1) <tg-spoiler>10/21</tg-spoiler>
+2) <tg-spoiler>52</tg-spoiler>
+3) <tg-spoiler>2 yechim (x = 2 hám x = 3)</tg-spoiler>
+4) <tg-spoiler>2 yechim</tg-spoiler>
+5) <tg-spoiler>200 m²</tg-spoiler>
+
+<b>Qısqasha sheshimi:</b>
+1) Hár bir had (1/2)·(1/n − 1/(n+2)) ge teń. Qalǵanı qısqaradı: (1/2)(1 − 1/21) = 10/21.
+2) x³ + 1/x³ = (x + 1/x)(x² − 1 + 1/x²). x² + 1/x² = 16 − 2 = 14, sonda 4·13 = 52.
+3) Anıqlanıw oblastı x ≥ 2. Kóbeyme ≤ 0 bolıwı ushın x = 3 yamasa x = 2.
+4) Shep tárep (x + y)(x − 1)² = 5. (x − 1)² = 1, sonda x = 0 yamasa x = 2. Juwap: (0; 5) hám (2; 3).
+5) x + 2y = 40, S = y(40 − 2y), maksimum y = 10 de: x = 20, S = 200.
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

@@ -1,0 +1,11 @@
+<b>Sinov: tugma va viktorina</b>
+Bu sinov posti. Tagida ikkita tugma va viktorina chiqishi kerak.
+TUGMA: Saytga o'tish | https://joldasbaevbegis90-hub.github.io/matematika
+TUGMA: YouTube | https://youtube.com/@matematika_edu
+---VIKTORINA---
+Savol: 15² = ?
+A: 205
+B: 215
+*C: 225
+D: 235
+Izoh: 1·2 = 2, oxiriga 25 yoziladi: 225

@@ -1,0 +1,16 @@
+<b>🧮 Matematikalıq fakt</b>
+
+Aytıwlarına qaraǵanda, kishkene Gauss mektepte 1 den 100 ge shekem barlıq sanlardı qosıwdı tez tapqan.
+
+Onıń usılı:
+1 + 100 = 101
+2 + 99 = 101
+3 + 98 = 101
+...
+Bunday jup 50 dana, demek:
+<b>50 · 101 = 5050</b>
+
+Ulıwma formula:
+<code>1 + 2 + ... + n = n(n + 1)/2</code>
+
+Tekserip kóriń: n = 10 bolsa, 10 · 11 / 2 = 55.

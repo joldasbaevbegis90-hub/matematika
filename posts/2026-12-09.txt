@@ -1,0 +1,16 @@
+<b>📝 Milliy sertifikat dárejesindegi másele</b>
+
+<code>√(x + 7) = x + 1</code>
+teńlemesin sheshiń.
+
+Másláhát: eki tárepti kvadratqa kóterseńiz, artıqsha túbir payda bolıwı múmkin. Aqırında tekseriń!
+
+Juwabıńızdı tómendegi viktorinada tańlań. Sheshimi ertaǵa shıǵadı.
+TUGMA: Saytta test tapsırıw | https://joldasbaevbegis90-hub.github.io/matematika
+---VIKTORINA---
+Savol: √(x + 7) = x + 1 teńlemesin sheshiń.
+A: −3
+*B: 2
+C: −3 hám 2
+D: Sheshimi joq
+Izoh: x + 1 ≥ 0 bolıwı kerek. x = −3 bolsa, x + 1 = −2, al √4 = 2, yaǵnıy teń emes.

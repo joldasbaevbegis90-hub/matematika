@@ -1,0 +1,18 @@
+<b>✅ Sheshimi: √(x + 7) = x + 1</b>
+
+<b>1-qadam. Anıqlanıw oblastı.</b>
+x + 7 ≥ 0 hám x + 1 ≥ 0, demek <b>x ≥ −1</b>.
+
+<b>2-qadam. Kvadratqa kóteremiz.</b>
+x + 7 = (x + 1)²
+x + 7 = x² + 2x + 1
+x² + x − 6 = 0
+(x + 3)(x − 2) = 0
+x = −3 yamasa x = 2
+
+<b>3-qadam. Tekseremiz.</b>
+x = −3: x ≥ −1 sharti orınlanbaydı (√4 = 2, biraq x + 1 = −2). Artıqsha túbir.
+x = 2: √9 = 3 hám 2 + 1 = 3 ✓
+
+<b>Juwap: x = 2</b> (B variant)
+TUGMA: Saytqa ótiw | https://joldasbaevbegis90-hub.github.io/matematika

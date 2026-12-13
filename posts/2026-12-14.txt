@@ -1,0 +1,12 @@
+<b>📊 Hápte nátiyjeleri</b>
+<i>6-dekabr — 13-dekabr</i>
+
+Tapsırılǵan test: <b>9</b>
+Ortasha nátiyje: <b>57%</b>
+Eń joqarı nátiyje: <b>90%</b>
+Belsendi oqıwshı: <b>20</b>
+
+Bul háptede tek 3-Test (Bóliniw belgileri, 2-variyant) tapsırıldı: 9 oqıwshı, ortasha nátiyje 57%.
+
+Basqa testlerdi de tapsırıp kóriń!
+TUGMA: Saytqa ótiw | https://joldasbaevbegis90-hub.github.io/matematika

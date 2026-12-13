@@ -1,0 +1,12 @@
+<b>🧮 Matematikalıq fakt</b>
+
+0,999... hám 1 bir san ekenin bilesiz be?
+
+Dálillew:
+x = 0,999... bolsın
+10x = 9,999...
+10x − x = 9,999... − 0,999... = 9
+9x = 9
+<b>x = 1</b>
+
+Demek, 0,999... hám 1 bir sannıń eki túrli jazılıwı.

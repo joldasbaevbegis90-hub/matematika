@@ -1,0 +1,15 @@
+<b>📝 Milliy sertifikat dárejesindegi másele</b>
+
+Teń janlı trapeciyanıń tiykarları 10 hám 4, jan tárepi 5 ke teń. Trapeciyanıń maydanın tabıń.
+
+Másláhát: biyiklikti tabıw ushın jan táreptiń ishinde tuwrı múyeshli úshmúyeshlik qarastırıń.
+
+Juwabıńızdı tómendegi viktorinada tańlań. Sheshimi ertaǵa shıǵadı.
+TUGMA: Saytta test tapsırıw | https://joldasbaevbegis90-hub.github.io/matematika
+---VIKTORINA---
+Savol: Teń janlı trapeciyanıń tiykarları 10 hám 4, jan tárepi 5. Maydanın tabıń.
+A: 20
+*B: 28
+C: 35
+D: 56
+Izoh: (10 − 4)/2 = 3, biyiklik √(5² − 3²) = 4. Maydan = (10 + 4)/2 · 4 = 28.

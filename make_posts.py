@@ -46,6 +46,7 @@ QOIDALAR:
 6. Hamma hisob-kitobni ikki marta tekshir. Noto'g'ri javob bo'lishi mumkin emas.
 7. Post o'quvchiga tushunarli bo'lsin: misol, qadamlar, formulalar aniq ko'rinsin.
 8. Post oxirida alohida qatorda: 📐 Sayt: {SAYT}
+9. Quyida OLDIN KANALGA YUBORILGAN postlar ro'yxati beriladi. Ularning mavzusi, misoli, sonlari va g'oyasini TAKRORLAMA. Mutlaqo yangi mavzu tanla.
 
 FORMAT ULGISI (faqat tuzilishi uchun):
 {ULGI}
@@ -61,8 +62,9 @@ KUNLAR = [
      "(masalan tez ko'paytirish, foiz yoki kvadrat hisoblash). Sarlavha: <b>💡 Matematika lifehack</b>. "
      "Usul matematik jihatdan to'g'ri ishlashi shart. 2 ta misol bilan ko'rsat. Oxirida mashq va javobi <tg-spoiler> ichida."),
     ("Chorshanba sertifikat masalasi",
-     "Milliy sertifikat imtihoni darajasidagi YANGI ORIGINAL masala yoz. Oddiy emas: yechish uchun 2-3 qadam kerak bo'lsin. "
-     "Mavzu: algebra, tenglama/tengsizlik, progressiya, geometriya yoki foiz masalalaridan biri. "
+     "Milliy sertifikat imtihonining QIYIN darajasidagi YANGI ORIGINAL masala yoz. Oddiy emas: yechish uchun 3-4 qadam kerak bo'lsin, "
+     "bir nechta tushunchani birlashtirsin (masalan progressiya + tenglama, logarifm + tengsizlik, parametrli tenglama, "
+     "geometriya + algebra, murakkab foiz masalasi). Javob variantlari ishonarli bo'lsin: xato yechimlardan chiqadigan javoblar ham ichida bo'lsin. "
      "Sarlavha: <b>🎯 Sertifikat masalasi</b>. Shart aniq bo'lsin va 4 ta javob varianti A) B) C) D) bo'lsin. "
      "Javobni va yechimni YOZMA, ertaga alohida post bo'ladi. Oxirida: 'Juwabın komentariyada jazıń' qatori."),
     ("Payshanba yechim",
@@ -75,14 +77,35 @@ KUNLAR = [
 ]
 
 
+def toza(matn):
+    return " ".join(re.sub(r"<[^>]+>", " ", matn).split())
+
+
 def oldingi_postlar():
-    fayllar = sorted(f for f in glob.glob("posts/*.txt") if "2099" not in f)[-14:]
+    fayllar = sorted(f for f in glob.glob("posts/*.txt") if "2099" not in f)[-30:]
     natija = []
     for f in fayllar:
         with open(f, encoding="utf-8") as x:
-            matn = re.sub(r"<[^>]+>", "", x.read())
-        natija.append(" ".join(matn.split())[:160])
+            natija.append(toza(x.read()))
     return natija
+
+
+def sozlar(matn):
+    return set(re.findall(r"[^\W\d_]{4,}|\d+", toza(matn).lower()))
+
+
+def oxshash_mi(yangi, oldingilar):
+    a = sozlar(yangi)
+    if not a:
+        return False
+    for eski in oldingilar:
+        b = sozlar(eski)
+        if not b:
+            continue
+        ulush = len(a & b) / len(a | b)
+        if ulush > 0.45:
+            return True
+    return False
 
 
 def soraw_ber(model, soraw):
@@ -90,7 +113,7 @@ def soraw_ber(model, soraw):
     dene = {
         "system_instruction": {"parts": [{"text": TALAP}]},
         "contents": [{"parts": [{"text": soraw}]}],
-        "generationConfig": {"temperature": 0.7},
+        "generationConfig": {"temperature": 0.8},
     }
     for n in range(1, 3):
         so_rov = urllib.request.Request(
@@ -138,16 +161,22 @@ def togri_mi(matn):
     return 80 < len(matn) < 3800
 
 
-def post_yoz(soraw):
+def post_yoz(soraw, taqiqlangan, takror_tekshir=True):
     for model in MODELLAR:
         print(f" Model: {model}")
-        xom = soraw_ber(model, soraw)
-        if xom is None:
-            continue
-        matn = tozala(xom)
-        if togri_mi(matn):
+        for urinish in range(2):
+            xom = soraw_ber(model, soraw)
+            if xom is None:
+                break
+            matn = tozala(xom)
+            if not togri_mi(matn):
+                print(f"  {model}: javob formati noto'g'ri")
+                break
+            if takror_tekshir and oxshash_mi(matn, taqiqlangan):
+                print(f"  {model}: oldingi post bilan o'xshash, qaytadan yozdiraman")
+                soraw += "\n\nDIQQAT: oldingi javobing oldingi postlarga juda o'xshash edi. Butunlay BOSHQA mavzu va boshqa sonlar tanla."
+                continue
             return matn, model
-        print(f"  {model}: javob formati noto'g'ri, keyingi model")
     return None, None
 
 
@@ -163,7 +192,7 @@ def main():
     os.makedirs("posts", exist_ok=True)
     oldingi = oldingi_postlar()
     hisobot = [f"Gemini yozgan haftalik postlar ({dushanba} dan boshlab).", "",
-               "**Merge qilishdan oldin tekshiring:** matematik savol/javoblar, Qoraqalpoq tili, [?] belgilari.", ""]
+               "**Merge qilishdan oldin tekshiring:** matematik savol/javoblar, Qoraqalpoq tili, [?] belgilari, takrorlanish.", ""]
     yozildi = 0
     chor_matni = ""
 
@@ -179,14 +208,16 @@ def main():
                     chor_matni = x.read()
             continue
 
-        soraw = topshiriq.replace("{oldingi}", chor_matni)
         if i == 3 and not chor_matni:
             hisobot.append(f"- {yol}: Chorshanba posti yo'q, yechim yozilmadi")
             continue
+        soraw = topshiriq.replace("{oldingi}", chor_matni)
         if oldingi:
-            soraw += "\n\nOLDINGI POSTLAR (mavzuni takrorlama):\n- " + "\n- ".join(oldingi[-10:])
+            soraw += "\n\nOLDIN YUBORILGAN POSTLAR (TAKRORLAMA):\n" + "\n".join(
+                f"[{k + 1}] {m[:350]}" for k, m in enumerate(oldingi[-20:])
+            )
 
-        matn, model = post_yoz(soraw)
+        matn, model = post_yoz(soraw, oldingi, takror_tekshir=(i != 3))
         if matn is None:
             hisobot.append(f"- {yol}: YOZIB BO'LMADI (hamma model muvaffaqiyatsiz)")
             continue
@@ -194,7 +225,7 @@ def main():
         with open(yol, "w", encoding="utf-8") as x:
             x.write(matn + "\n")
         yozildi += 1
-        oldingi.append(" ".join(re.sub(r"<[^>]+>", "", matn).split())[:160])
+        oldingi.append(toza(matn))
         if i == 2:
             chor_matni = matn
         shubha = matn.count("[?]")

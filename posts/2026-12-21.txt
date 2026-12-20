@@ -1,0 +1,21 @@
+<b>🔢 Matematikalıq fakt</b>
+
+2520 — 1 den 10 ǵa shekemgi barlıq sanlarǵa qaldıqsız bólinetuǵın eń kishi san.
+
+Tekserip kóreyik:
+2520 : 2 = 1260
+2520 : 3 = 840
+2520 : 4 = 630
+2520 : 5 = 504
+2520 : 6 = 420
+2520 : 7 = 360
+2520 : 8 = 315
+2520 : 9 = 280
+2520 : 10 = 252
+
+Nege 2520? Sanlardıń eń úlken dárejeleri: 2³, 3², 5, 7. Olardıń kóbeymesi: 8 · 9 · 5 · 7 = 2520.
+
+🧠 Sınap kór: 1 den 12 ge shekemgi barlıq sanlarǵa bólinetuǵın eń kishi san neshege teń?
+Juwabı: <tg-spoiler>27720 (2520 · 11)</tg-spoiler>
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

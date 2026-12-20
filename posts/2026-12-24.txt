@@ -1,0 +1,37 @@
+<b>✅ Masala yechimi</b>
+
+<b>Másele shárti:</b>
+Ósiwshi arifmetikalıq progressiyanıń dáslepki úsh aǵzasınıń qosındısı 21 ge, kvadratlarınıń qosındısı 197 ge teń. Usı progressiyanıń 7-aǵzasın tabıń.
+
+<b>Sheshiliwi:</b>
+
+<b>1-qadam.</b> Arifmetikalıq progressiyanıń dáslepki úsh aǵzasın qolaylı túrde belgilep alamız:
+a₁ = a − d
+a₂ = a
+a₃ = a + d
+
+<b>2-qadam.</b> Aǵzalar qosındısınan ekinshi aǵzanı tabamız:
+(a − d) + a + (a + d) = 21
+3a = 21
+a = 7 (demek, ekinshi aǵza a₂ = 7)
+
+<b>3-qadam.</b> Kvadratlar qosındısı shártinen paydalanıp, d ayırmasın tabamız:
+(7 − d)² + 7² + (7 + d)² = 197
+(49 − 14d + d²) + 49 + (49 + 14d + d²) = 197
+147 + 2d² = 197
+2d² = 50
+d² = 25
+
+Másele shártinde progressiya <i>ósiwshi</i> delingen, sonlıqtan d musbat bolıwı kerek:
+d = 5
+
+Birinshi aǵza:
+a₁ = 7 − 5 = 2
+
+<b>4-qadam.</b> Progressiyanıń 7-aǵzasın formulası boyınsha esaplaymız:
+a₇ = a₁ + 6d
+a₇ = 2 + 6 · 5 = 2 + 30 = 32
+
+Durıs juwap: <tg-spoiler>B) 32</tg-spoiler>
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

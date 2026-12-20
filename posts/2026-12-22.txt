@@ -1,0 +1,22 @@
+<b>💡 Matematika lifehack</b>
+
+Aqırı 5 penen pitetuǵın sanlardıń kvadratın awızsha tabıw júdá ańsat!
+
+Qásiyet: Onlıq xanasındaǵı sandı ózinen keyingi kelgen sanǵa kóbeytemiz hám nátiyjeniń aqırına 25 sanın jazıp qoyamız.
+
+Birinshi mısal: 35²
+1) 3 ti ózinen bir san úlken sanǵa kóbeytemiz: 3 · 4 = 12
+2) Aqırına 25 ti tirkeymiz: 1225
+Demek, 35² = 1225
+
+Ekinshi mısal: 75²
+1) 7 ni ózinen bir san úlken sanǵa kóbeytemiz: 7 · 8 = 56
+2) Aqırına 25 ti tirkeymiz: 5625
+Demek, 75² = 5625
+
+Nege solay? Matematikalıq dálillew: (10a + 5)² = 100a² + 100a + 25 = 100 · a(a + 1) + 25 formulasına tiykarlanǵan.
+
+🧠 Sınap kór: 85² neshege teń?
+Juwabı: <tg-spoiler>7225 (sebebi 8 · 9 = 72, aqırına 25 jazıladı)</tg-spoiler>
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

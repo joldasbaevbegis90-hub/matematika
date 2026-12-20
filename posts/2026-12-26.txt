@@ -1,0 +1,14 @@
+<b>🏆 Hápte nátiyjeleri</b>
+<i>13-dekabr — 20-dekabr</i>
+
+Jámi 167 oqıwshıdan 31 i bul háptede belsendi boldı.
+
+<b>Testler boyınsha:</b>
+• 3-Test (Bóliniw belgileri, 2-variyant): 14 oqıwshı tapsırdı, ortasha nátiyje <b>42%</b>
+• Test-1 (Natural hám pútin sanlar): 2 oqıwshı tapsırdı, ortasha nátiyje <b>53%</b>
+
+Eń joqarı nátiyje: <b>100%</b>
+
+Bóliniw belgileri testi eń kóp tapsırıldı, biraq ortasha nátiyje 42% edi. Bul temanı qaytadan qarap shıǵıw paydalı.
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

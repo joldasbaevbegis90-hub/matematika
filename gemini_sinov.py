@@ -1,11 +1,12 @@
 import os
 import json
 import time
+import socket
 import urllib.request
 import urllib.error
 
 KALIT = os.environ["GEMINI_API_KEY"]
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-4-hydrogen")
+MODEL = os.environ.get("GEMINI_MODEL") or "gemini-4-hydrogen"
 
 TALAP = (
     "Sen matematika oqıtıwshısı Begis ushın Telegram kanalına post jazatuģın "
@@ -24,7 +25,7 @@ dene = {
     "contents": [{"parts": [{"text": SORAW}]}],
 }
 
-URINISH = 5
+URINISH = 3
 natija = None
 for n in range(1, URINISH + 1):
     so_rov = urllib.request.Request(
@@ -33,18 +34,23 @@ for n in range(1, URINISH + 1):
         headers={"Content-Type": "application/json", "x-goog-api-key": KALIT},
     )
     try:
-        with urllib.request.urlopen(so_rov, timeout=120) as javob:
+        with urllib.request.urlopen(so_rov, timeout=60) as javob:
             natija = json.load(javob)
         break
     except urllib.error.HTTPError as xato:
         print(f"Urinish {n}/{URINISH}: xato kodi {xato.code}")
         print(xato.read().decode("utf-8"))
-        if xato.code in (429, 500, 503, 504) and n < URINISH:
-            kutish = 20 * n
-            print(f"{kutish} soniya kutaman...")
-            time.sleep(kutish)
-        else:
+        if xato.code not in (429, 500, 503, 504):
             raise SystemExit(1)
+    except (TimeoutError, socket.timeout, urllib.error.URLError) as xato:
+        print(f"Urinish {n}/{URINISH}: javob kelmadi ({xato})")
+    if n < URINISH:
+        print("20 soniya kutaman...")
+        time.sleep(20)
+
+if natija is None:
+    print("Hamma urinish muvaffaqiyatsiz bo'ldi. Boshqa model sinab ko'ring.")
+    raise SystemExit(1)
 
 qismlar = natija["candidates"][0]["content"]["parts"]
 print("MODEL:", MODEL)

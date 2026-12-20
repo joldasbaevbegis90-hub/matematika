@@ -1,3 +1,4 @@
+SAYT = "https://joldasbaevbegis90-hub.github.io/matematika"
 ULGI = """<b>🔢 SARLAVHA</b>
 
 Qısqa kirispe jumla.

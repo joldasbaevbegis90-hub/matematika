@@ -1,26 +1,21 @@
 <b>🔢 Matematikalıq fakt</b>
 
-1 den baslap izbe-iz kelgen dáslepki taq sanlardıń qosındısı hár dayım tolıq kvadrat boladı! 
+2520 — 1 den 10 ǵa shekemgi barlıq sanlarǵa qaldıqsız bólinetuǵın eń kishi san.
 
-Anıǵıraq aytqanda, dáslepki n dana taq sannıń qosındısı n² ge teń:
+Tekserip kóreyik:
+2520 : 2 = 1260
+2520 : 3 = 840
+2520 : 4 = 630
+2520 : 5 = 504
+2520 : 6 = 420
+2520 : 7 = 360
+2520 : 8 = 315
+2520 : 9 = 280
+2520 : 10 = 252
 
-1-mısal (dáslepki 1 san):
-1 = 1²
+Nege 2520? Sanlardıń eń úlken dárejeleri: 2³, 3², 5, 7. Olardıń kóbeymesi: 8 · 9 · 5 · 7 = 2520.
 
-2-mısal (dáslepki 2 san):
-1 + 3 = 4 = 2²
-
-3-mısal (dáslepki 3 san):
-1 + 3 + 5 = 9 = 3²
-
-4-mısal (dáslepki 4 san):
-1 + 3 + 5 + 7 = 16 = 4²
-
-Nege solay?
-Arifmetikalıq progressiya boyınsha dáslepki n taq sannıń qosındısı:
-S = ((1 + 2n − 1) / 2) · n = (2n / 2) · n = n² boladı.
-
-🧠 Sınap kór: Dáslepki 10 taq sannıń qosındısı neshege teń? (1 + 3 + 5 + ... + 19 = ?)
-Juwabı: <tg-spoiler>10² = 100</tg-spoiler>
+🧠 Sınap kór: 1 den 12 ge shekemgi barlıq sanlarǵa bólinetuǵın eń kishi san neshege teń?
+Juwabı: <tg-spoiler>27720 (2520 · 11)</tg-spoiler>
 
 📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

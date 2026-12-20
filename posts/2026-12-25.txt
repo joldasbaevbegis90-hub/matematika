@@ -1,0 +1,14 @@
+<b>📝 Mini test</b>
+
+Óz bilimińizdi sınap kóriń! Hár túrli temalardan dúzilgen 5 qısqa sorawǵa juwap beriń hám ózińizdi tekseriń:
+
+1) 2^(x+1) + 2^x = 24 teńlemesin sheshiń.
+2) Úshmúyeshliktiń ishki múyeshleri 2:3:4 qatnasında. Onıń eń úlken múyeshin tabıń.
+3) x² − 5x + 3 = 0 teńlemesiniń korenleri x₁ hám x₂ bolsa, 1/x₁ + 1/x₂ ańlatpasınıń mánisin tabıń.
+4) Esaplań: log₂ 48 − log₂ 3
+5) Qaltada 4 qızıl hám 6 kók shar bar. Qaltadan tosınnan [?] alınǵan bir shardıń qızıl bolıw itimallıǵın tabıń.
+
+Juwaplar:
+<tg-spoiler>1-3, 2-80°, 3-5/3, 4-4, 5-0,4</tg-spoiler>
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

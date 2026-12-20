@@ -1,23 +1,27 @@
 name: Gemini sinov
 on:
   workflow_dispatch:
-    inputs:
-      model:
-        description: "Model nomi"
-        default: "gemini-4-hydrogen"
 
 jobs:
   sinov:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Modellar royxati
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 modellar.py
-      - name: Gemini'dan bitta post so'rash
+      - name: "1) gemini-3.8-flash"
         if: always()
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ inputs.model }}
+          GEMINI_MODEL: gemini-3.8-flash
+        run: python3 gemini_sinov.py
+      - name: "2) gemini-3.5-flash"
+        if: always()
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash
+        run: python3 gemini_sinov.py
+      - name: "3) gemini-3.5-flash-lite"
+        if: always()
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
         run: python3 gemini_sinov.py

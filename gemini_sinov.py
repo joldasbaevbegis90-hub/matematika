@@ -1,5 +1,6 @@
 import os
 import json
+import time
 import urllib.request
 import urllib.error
 
@@ -22,20 +23,30 @@ dene = {
     "system_instruction": {"parts": [{"text": TALAP}]},
     "contents": [{"parts": [{"text": SORAW}]}],
 }
-so_rov = urllib.request.Request(
-    url,
-    data=json.dumps(dene).encode("utf-8"),
-    headers={"Content-Type": "application/json", "x-goog-api-key": KALIT},
-)
 
-try:
-    with urllib.request.urlopen(so_rov, timeout=120) as javob:
-        natija = json.load(javob)
-    qismlar = natija["candidates"][0]["content"]["parts"]
-    print("MODEL:", MODEL)
-    print("-----")
-    print("".join(q.get("text", "") for q in qismlar))
-except urllib.error.HTTPError as xato:
-    print("XATO KODI:", xato.code)
-    print(xato.read().decode("utf-8"))
-    raise
+URINISH = 5
+natija = None
+for n in range(1, URINISH + 1):
+    so_rov = urllib.request.Request(
+        url,
+        data=json.dumps(dene).encode("utf-8"),
+        headers={"Content-Type": "application/json", "x-goog-api-key": KALIT},
+    )
+    try:
+        with urllib.request.urlopen(so_rov, timeout=120) as javob:
+            natija = json.load(javob)
+        break
+    except urllib.error.HTTPError as xato:
+        print(f"Urinish {n}/{URINISH}: xato kodi {xato.code}")
+        print(xato.read().decode("utf-8"))
+        if xato.code in (429, 500, 503, 504) and n < URINISH:
+            kutish = 20 * n
+            print(f"{kutish} soniya kutaman...")
+            time.sleep(kutish)
+        else:
+            raise SystemExit(1)
+
+qismlar = natija["candidates"][0]["content"]["parts"]
+print("MODEL:", MODEL)
+print("-----")
+print("".join(q.get("text", "") for q in qismlar))

@@ -1,34 +1,26 @@
 <b>✅ Masala yechimi</b>
 
-Keńse [?] kúnimizdegi kórsetkishli teńleme hám logarifm máselesiniń tolıq sheshimi menen tanıstıramız.
-
-<b>Másele shárti:</b> 
-2^(x + 2) − 2^x = 48 teńlemesiniń túbirin tabıń hám nátiyjenin log2(x + 4) mánisin anıqlań.
+<b>Másele shárti:</b>
+2^(x + 2) − 2^x = 48 teńlemesiniń túbirin tabıń hám log₂(x + 4) mánisin anıqlań.
 
 <b>Sheshiliwi:</b>
 
-<b>1-qadam.</b> Kórsetkishli teńlemeni sheshemiz.
-2^(x + 2) − 2^x = 48 ańlatpasında qásiyetti paydalanıp, 2^(x + 2) ti 2^x · 2² dep jazıp alamız:
+<b>1-qadam.</b> 2^(x + 2) ti 2^x · 2² dep jazamız:
 2^x · 4 − 2^x = 48
 
-<b>2-qadam.</b> Ortasqa 2^x ti shıǵaramız:
+<b>2-qadam.</b> 2^x ti qawsırmanıń sırtına shıǵaramız:
 2^x · (4 − 1) = 48
 2^x · 3 = 48
 
-<b>3-qadam.</b> Teńlemeni 3 ke bólemiz:
-2^x = 48 / 3
+<b>3-qadam.</b> 3 ke bólemiz:
 2^x = 16
+2⁴ = 16 bolǵanı ushın <b>x = 4</b>.
 
-Bul jerden x = 4 ekeni kelip shıǵadı, sebebi 2 tortinshi dárejesi 16 ga teń.
+<b>4-qadam.</b> x tiń mánisin qoyamız:
+log₂(4 + 4) = log₂ 8
 
-<b>4-qadam.</b> Endi tabılǵan x mánisin log2(x + 4) ańlatpasına qoyamız:
-log2(4 + 4) = log2(8)
+<b>5-qadam.</b> 2³ = 8 bolǵanı ushın log₂ 8 = 3.
 
-<b>5-qadam.</b> Logarifmdi esaplaymız:
-2 nindeshinshi dárejesi 8 ge teń? Álbette, 3. Demek, log2(8) = 3.
-
-Durıs juwap: B varianti (3).
-
-Juwabı: <tg-spoiler>B) 3</tg-spoiler>
+Durıs juwap: <tg-spoiler>B) 3</tg-spoiler>
 
 📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

@@ -1,0 +1,14 @@
+<b>🏆 Hápte nátiyjeleri</b>
+<i>20-dekabr — 27-dekabr</i>
+
+Jámi 167 oqıwshıdan bul háptede test tapsırǵanlar:
+
+<b>Testler boyınsha:</b>
+• 3-Test (Bóliniw belgileri, 2-variyant): 8 tapsırıw, ortasha nátiyje <b>50%</b>
+• Test-2 (Natural hám pútin sanlar, 2-variant): 1 tapsırıw
+
+Jámi 9 test tapsırıldı, ortasha nátiyje <b>46%</b>, eń joqarı nátiyje <b>100%</b>.
+
+Hárbir test tapsırıw — jańa bilim. Siz de ózińizdi sınap kóriń!
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

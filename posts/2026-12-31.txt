@@ -1,3 +1,7 @@
+<b>🎄 Jańa jıl menen!</b>
+
+Húrmetli oqıwshılar! Kelip atırǵan 2027-jıl sizge tabıs, bilim hám quwanısh alıp kelsin!
+
 <b>✅ Masala yechimi</b>
 
 <b>Másele shárti:</b>
@@ -22,5 +26,7 @@ log₂(4 + 4) = log₂ 8
 <b>5-qadam.</b> 2³ = 8 bolǵanı ushın log₂ 8 = 3.
 
 Durıs juwap: <tg-spoiler>B) 3</tg-spoiler>
+
+🎁 Jańa jıl sıyı: 2027 ápiwayı san, yaǵnıy ol tek 1 ge hám ózine bólinedi.
 
 📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

@@ -1,0 +1,11 @@
+<b>📊 Haftalik xulosa</b>
+
+Bul hápte sayttaǵı nátiyjeler:
+✅ Tapsırılǵan test: <b>9</b>
+✅ Ortasha nátiyje: <b>46%</b>
+✅ Eń joqarı nátiyje: <b>100%</b>
+✅ Belsendi oqıwshı: <b>2</b>
+
+Keler háptede de jańa másele, sheshim hám testler menen dawam etemiz. Testlerdi tapsırıp, ózińizdi sınap kóriń!
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

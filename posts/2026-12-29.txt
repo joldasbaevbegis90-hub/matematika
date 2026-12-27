@@ -1,22 +1,20 @@
 <b>💡 Matematika lifehack</b>
 
-Eki xanalı sandı 5ke [?] juwman bol[?] tegis [?] kvadratqa kóteriw[?] ushın júdá ańsat ájayıp usıl bar. 
+Procentti esaplaw qıyın bolsa, sanlardıń ornın almastırıń!
 
-Eger eki xanalı sannıń aqırı 5 penen pitse, onı kvadratqa kóteriw júdá tez ámelge asırıladı.
+Qásiyet: a sanınıń b% i, b sanınıń a% ine teń.
 
-Birinshi mısal: <b>35²</b>
-1) Aqırındaǵı 5 tiń kvadratı 25 ke jazıladı.
-2) Aldıńǵı 3 sanın onnan keyingi kishi [?] emes, úlken [?] sanǵa, yaǵnıy 4 ke kóbeytemiz: 3 · 4 = 12.
-3) Nátiyjelerdi birlestiremiz: <b>1225</b>.
+Birinshi mısal: 75 sanınıń 4% i
+Ornın almastıramız: 4 sanınıń 75% i = 3
+Demek, 75 sanınıń 4% i = 3
 
-Ekinshi mısal: <b>75²</b>
-1) 5 tiń kvadratı: 25.
-2) 7 sanın 8 ge kóbeytemiz: 7 · 8 = 56.
-3) Nátiyje: <b>5625</b>.
+Ekinshi mısal: 25 sanınıń 16% i
+Ornın almastıramız: 16 sanınıń 25% i = 16 : 4 = 4
+Demek, 25 sanınıń 16% i = 4
 
-Nege solay? Algebraikalıq túsindiriw: (10a + 5)² = 100a² + 100a + 25 = 100a(a + 1) + 25. Bul formula aldınǵı xananı keyingi sanǵa kóbeytip, arqasına 25 jazıwdı bildiredi.
+Nege solay? a sanınıń b% i = a · b / 100, ol b sanınıń a% i menen birdey, sebebi kóbeytiwde ornın almastırıw múmkin.
 
-🧠 Sınap kór: <b>85² neshege teń?</b>
-Juwabı: <tg-spoiler>7225</tg-spoiler>
+🧠 Sınap kóriń: 50 sanınıń 14% i neshege teń?
+Juwabı: <tg-spoiler>7 (14 sanınıń 50% i = 14 : 2)</tg-spoiler>
 
 📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

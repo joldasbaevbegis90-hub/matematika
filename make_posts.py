@@ -41,12 +41,13 @@ QOIDALAR:
 1. Format: Telegram HTML. Faqat <b>, <i>, <code>, <tg-spoiler> teglarini ishlat. Markdown (**, #, `) ISHLATMA.
 2. "<", ">" va "&" belgilarini yozma. Taqqoslash uchun so'z bilan yoz (kishi, úlken) yoki &lt; &gt; &amp; ishlat.
 3. Formulalar oddiy matn bilan: x², √x, a/b, π. LaTeX yo'q.
-4. Aniq bilmagan qoraqalpoq so'zlaring yoniga [?] qo'y.
+4. [?] belgisini HECH QACHON yozma. Aniq bilmagan so'z o'rniga oddiy, ishonchli, qisqa so'z ishlat. Murakkab so'zlardan qoch.
 5. Hech qanday shaxs ismini yozma. Fakt to'qima: faqat to'liq ishonchli, tekshirib bo'ladigan narsa yoz. Bo'sh, ma'nosiz gap yozma.
 6. Hamma hisob-kitobni ikki marta tekshir. Noto'g'ri javob bo'lishi mumkin emas.
 7. Post o'quvchiga tushunarli bo'lsin: misol, qadamlar, formulalar aniq ko'rinsin.
 8. Post oxirida alohida qatorda: 📐 Sayt: {SAYT}
 9. Quyida OLDIN KANALGA YUBORILGAN postlar ro'yxati beriladi. Ularning mavzusi, misoli, sonlari va g'oyasini TAKRORLAMA. Mutlaqo yangi mavzu tanla.
+10. Bu mavzular kanalda ALLAQACHON chiqqan, ularni va ularga o'xshash g'oyalarni qayta tanlama: toq sonlar yig'indisi = n²; 5 bilan tugaydigan sonni kvadratga ko'tarish; 1 dan 100 gacha sonlar yig'indisi (Gauss usuli); 11 ga, 5 ga va 9 ga tez ko'paytirish; 0,999... = 1; 2520 va eng kichik umumiy karrali; tolıq sanlar (6, 28, 496); a sonining b% i = b sonining a% i; 15² va shunga o'xshash kvadrat hisoblash usullari.
 
 FORMAT ULGISI (faqat tuzilishi uchun):
 {ULGI}

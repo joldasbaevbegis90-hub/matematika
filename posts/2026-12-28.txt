@@ -1,15 +1,16 @@
 <b>🔢 Matematikalıq fakt</b>
 
-Kvadratlarǵa baylanıslı tańqarlıqlı qásiyet: 1 den baslap qatar kiyatırǵan taq sanlardıń qosındısı hár qashan tolıq kvadrat boladı.
+Sannıń ózinen basqa barlıq bóliwshileriniń qosındısı sanǵa teń bolsa, ol <b>tolıq san</b> dep ataladı.
 
-Birinshi mısal: 1 = 1²
-Ekinshi mısal: 1 + 3 = 4 (bul 2²)
-Úshinshi mısal: 1 + 3 + 5 = 9 (bul 3²)
-Tórtinshi mısal: 1 + 3 + 5 + 7 = 16 (bul 4²)
+Eń kishi tolıq san: 6
+1 + 2 + 3 = 6
 
-Nege solay? Geometriyalıq tárepten qarasaq, hár bir jańa taq san kvadratqa jańa qatardaǵı noqatlardı qosıp, onı úlkeytip baradı. Sonıń ushın n dana taq sannıń qosındısı n² ge teń boladı.
+Keyingisi: 28
+1 + 2 + 4 + 7 + 14 = 28
 
-🧠 Sınap kór: 1 + 3 + 5 + 7 + 9 + 11 qosındısı neshege teń?
-Juwabı: <tg-spoiler>36 (yaǵnıy 6²)</tg-spoiler>
+Úshinshi tolıq san: 496.
+
+🧠 Sınap kóriń: 12 tolıq san ba?
+Juwabı: <tg-spoiler>Yaq: 1 + 2 + 3 + 4 + 6 = 16, al 16 ≠ 12</tg-spoiler>
 
 📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

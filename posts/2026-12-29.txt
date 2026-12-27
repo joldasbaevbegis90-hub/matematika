@@ -1,0 +1,22 @@
+<b>💡 Matematika lifehack</b>
+
+Eki xanalı sandı 5ke [?] juwman bol[?] tegis [?] kvadratqa kóteriw[?] ushın júdá ańsat ájayıp usıl bar. 
+
+Eger eki xanalı sannıń aqırı 5 penen pitse, onı kvadratqa kóteriw júdá tez ámelge asırıladı.
+
+Birinshi mısal: <b>35²</b>
+1) Aqırındaǵı 5 tiń kvadratı 25 ke jazıladı.
+2) Aldıńǵı 3 sanın onnan keyingi kishi [?] emes, úlken [?] sanǵa, yaǵnıy 4 ke kóbeytemiz: 3 · 4 = 12.
+3) Nátiyjelerdi birlestiremiz: <b>1225</b>.
+
+Ekinshi mısal: <b>75²</b>
+1) 5 tiń kvadratı: 25.
+2) 7 sanın 8 ge kóbeytemiz: 7 · 8 = 56.
+3) Nátiyje: <b>5625</b>.
+
+Nege solay? Algebraikalıq túsindiriw: (10a + 5)² = 100a² + 100a + 25 = 100a(a + 1) + 25. Bul formula aldınǵı xananı keyingi sanǵa kóbeytip, arqasına 25 jazıwdı bildiredi.
+
+🧠 Sınap kór: <b>85² neshege teń?</b>
+Juwabı: <tg-spoiler>7225</tg-spoiler>
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika

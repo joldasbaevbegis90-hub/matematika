@@ -1,0 +1,14 @@
+<b>🎯 Sertifikat masalasi</b>
+
+Kórsetkishli teńleme hám logarifm túsiniklerin biriktirip isleytuǵın qıyın dárejedegi jańa másele.
+
+<b>2^(x + 2) − 2^x = 48</b> teńlemesiniń túbirin tabıń hám nátiyjenin log2(x + 4) mánisin anıqlań.
+
+A) 2
+B) 3
+C) 4
+D) 5
+
+Juwabın komentariyada jazıń. Durıs juwap hám tolıq sheshimi erteń járiyalanadı!
+
+📐 Sayt: https://joldasbaevbegis90-hub.github.io/matematika
